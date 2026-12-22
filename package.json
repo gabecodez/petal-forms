@@ -1,0 +1,13 @@
+{
+  "name": "petal-forms",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.13.0" },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  }
+}
+

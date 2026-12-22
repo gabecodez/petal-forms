@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Builder — Petal Forms</title>
+  <link rel="icon" href="../assets/petal.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module" src="../assets/builder.js"></script>
+</head>
+<body class="builder-page">
+  <header class="site-header">
+    <nav class="shell nav" aria-label="Builder">
+      <a class="brand" href="../"><img src="../assets/petal.svg" alt="" width="29" height="29">petal<span>forms</span></a>
+      <a class="source-link" href="https://github.com/gabecodez/petal-forms#self-hosting">Self-host Petal ↗</a>
+    </nav>
+  </header>
+  <main class="shell builder">
+    <div class="builder-heading">
+      <div><h1>Form builder</h1><p id="builder-mode">Drafts are saved in this browser.</p></div>
+      <div class="builder-actions">
+        <button class="button secondary small" id="download" type="button">Export JSON</button>
+        <label class="button secondary small" for="import">Import JSON</label>
+        <input class="visually-hidden" type="file" id="import" accept=".json,application/json">
+        <button class="button small" id="share" type="button">Create share link</button>
+      </div>
+    </div>
+    <div id="builder-status" class="status" role="status"></div>
+    <div id="share-box" class="share-box" hidden>
+      <label for="share-url">Form link</label>
+      <div class="share-row">
+        <input id="share-url" readonly>
+        <button class="button secondary small" id="copy" type="button">Copy</button>
+        <a class="button secondary small" id="open-form" target="_blank" rel="noopener">Open ↗</a>
+      </div>
+    </div>
+    <div class="builder-grid">
+      <section class="editor" aria-labelledby="editor-title">
+        <h2 id="editor-title">Questions</h2>
+        <label class="field">Form title <input id="form-title" maxlength="120"></label>
+        <label class="field">Thank-you message <input id="form-thanks" maxlength="240"></label>
+        <div id="questions"></div>
+        <button class="button secondary" id="add-question" type="button">+ Add question</button>
+      </section>
+      <section class="preview" aria-labelledby="preview-title">
+        <div class="preview-header"><h2 id="preview-title">Preview</h2><button class="text-button" id="refresh" type="button">Restart</button></div>
+        <div class="preview-content" id="preview-form"></div>
+      </section>
+    </div>
+    <section class="responses" id="responses" hidden aria-labelledby="responses-title">
+      <h2 id="responses-title">Responses</h2>
+      <label class="field">Published form <select id="published"></select></label>
+      <a class="button secondary small" id="csv">Download CSV</a>
+    </section>
+    <noscript>Enable JavaScript to use the form builder.</noscript>
+  </main>
+</body>
+</html>
+

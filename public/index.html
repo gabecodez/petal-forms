@@ -4,13 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Build conversational forms and surveys with Petal Forms, a free and open-source Typeform alternative.">
-  <meta name="theme-color" content="#faf8ff">
+  <meta name="theme-color" content="#161022">
   <title>Petal Forms — Open-source conversational forms</title>
   <link rel="icon" href="assets/petal.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/iris-hero.webp" as="image">
   <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/splash.css">
   <script type="module" src="assets/demo.js"></script>
 </head>
-<body>
+<body class="splash">
   <header class="site-header">
     <nav class="shell nav" aria-label="Main">
       <a class="brand" href="./"><img src="assets/petal.svg" alt="" width="29" height="29">petal<span>forms</span></a>
@@ -25,42 +27,42 @@
     </nav>
   </header>
   <main>
-    <div class="hero-background">
-      <section class="hero shell" aria-labelledby="hero-title">
-        <a class="license-chip" href="https://github.com/gabecodez/petal-forms/blob/main/LICENSE"><span></span> 100% open source <span aria-hidden="true">↗</span></a>
-        <h1 id="hero-title">Forms that feel<br> <em>like a conversation.</em></h1>
-        <p class="hero-copy">Meet Petal, the open-source Typeform alternative. Build beautiful forms and surveys, one question at a time.</p>
-        <div class="hero-actions">
-          <a class="button" href="builder/">Build a form <span aria-hidden="true">↗</span></a>
-          <a class="button secondary" href="#demo"><span aria-hidden="true" class="play">▷</span> Try the demo</a>
-        </div>
-      </section>
-      <section class="demo-window shell" id="demo" aria-label="Interactive example">
-        <div class="window-bar">
-          <div class="window-dots" aria-hidden="true"><i></i><i></i><i></i></div>
-          <span>Customer feedback</span>
-          <span class="live"><i></i> Live demo</span>
-        </div>
-        <div class="demo-grid">
-          <div class="demo-content">
-            <div id="demo-form"></div>
-            <noscript>Enable JavaScript to try the interactive form.</noscript>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-art" aria-hidden="true"></div>
+      <div class="shell hero-layout">
+        <div class="hero-message">
+          <a class="license-chip" href="https://github.com/gabecodez/petal-forms/blob/main/LICENSE"><span aria-hidden="true"></span> Open source · MIT license <span aria-hidden="true">↗</span></a>
+          <h1 id="hero-title">Good questions.<br><em>Great forms.</em></h1>
+          <p>Petal is the open-source Typeform alternative. Make forms and surveys that feel like a conversation, one question at a time.</p>
+          <div class="hero-actions">
+            <a class="button" href="builder/">Build a form <span aria-hidden="true">↗</span></a>
+            <a class="demo-link" href="#demo">Try the demo <span aria-hidden="true">↓</span></a>
           </div>
-          <div class="demo-art"><img src="assets/iris.webp" alt="" width="720" height="960"></div>
         </div>
-      </section>
-    </div>
+        <section class="demo-window" id="demo" tabindex="-1" aria-label="Live customer feedback demo">
+          <header class="demo-header">
+            <span>Customer feedback</span>
+            <span class="live"><i aria-hidden="true"></i> Live demo</span>
+          </header>
+          <div id="demo-form" class="demo-content"></div>
+          <noscript><p class="demo-content">Enable JavaScript to try the interactive form.</p></noscript>
+        </section>
+      </div>
+    </section>
     <section class="features shell" id="features" aria-labelledby="features-title">
-      <h2 id="features-title">Make the form you want.</h2>
+      <h2 id="features-title">From first question<br> to last response.</h2>
       <div class="feature-grid">
-        <article><span class="feature-icon" aria-hidden="true">▤</span><h3>Build in minutes</h3><p>Mix text, email, number and multiple-choice questions. Reorder them and preview the whole flow as you go.</p></article>
-        <article><span class="feature-icon" aria-hidden="true">→</span><h3>Ask one at a time</h3><p>Give each question its own screen. Share the form with a link so people can reply on any device.</p></article>
-        <article><span class="feature-icon" aria-hidden="true">↓</span><h3>Take your data with you</h3><p>Self-host Petal to collect responses in your own database. Download them as CSV whenever you need them.</p></article>
+        <article><span class="feature-icon" aria-hidden="true">▤</span><h3>Build in minutes</h3><p>Mix five question types, reorder questions, and preview the flow as you go.</p></article>
+        <article><span class="feature-icon" aria-hidden="true">↗</span><h3>Share with a link</h3><p>Give each question its own screen. People can work through your form on their phone or computer.</p></article>
+        <article><span class="feature-icon" aria-hidden="true">↓</span><h3>Keep your responses</h3><p>Self-host Petal to collect responses in your own database and download them as CSV.</p></article>
       </div>
     </section>
     <section class="closing shell">
-      <h2>What would you like to ask?</h2>
-      <a class="button" href="builder/">Build your first form <span aria-hidden="true">↗</span></a>
+      <div>
+        <h2>What would you like to ask?</h2>
+        <a class="button" href="builder/">Build your first form <span aria-hidden="true">↗</span></a>
+      </div>
+      <img src="assets/petal.svg" alt="" width="240" height="240" loading="lazy">
     </section>
   </main>
   <footer class="shell footer">

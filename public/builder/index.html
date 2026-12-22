@@ -18,7 +18,7 @@
   <main class="shell builder">
     <div class="builder-heading">
       <div><h1>Form builder</h1><p id="builder-mode">Drafts stay in this browser. Self-host Petal to collect responses.</p></div>
-      <div class="builder-actions">
+      <div class="builder-actions" id="builder-actions" inert>
         <button class="button secondary small" id="download" type="button">Export JSON</button>
         <label class="button secondary small" for="import">Import JSON</label>
         <input class="visually-hidden" type="file" id="import" accept=".json,application/json">
@@ -35,7 +35,7 @@
       </div>
     </div>
     <div class="builder-grid">
-      <section class="editor" aria-labelledby="editor-title">
+      <section class="editor" id="editor" aria-labelledby="editor-title" inert>
         <h2 id="editor-title">Questions</h2>
         <label class="field">Form title <input id="form-title" maxlength="120"></label>
         <label class="field">Thank-you message <input id="form-thanks" maxlength="240"></label>

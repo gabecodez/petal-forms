@@ -220,6 +220,7 @@ function updateCsv() {
 
 get("published").addEventListener("change", updateCsv);
 drawEditor();
+get("editor").inert = false;
 if (!location.hostname.endsWith(".github.io")) {
   try {
     const response = await fetch(new URL("mode", api));
@@ -233,3 +234,4 @@ if (!location.hostname.endsWith(".github.io")) {
     status.textContent = "The response server is unavailable. You can still export your form or create a preview link.";
   }
 }
+get("builder-actions").inert = false;

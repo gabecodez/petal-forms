@@ -75,4 +75,3 @@ test("owner publishes a form, receives responses, and exports them after restart
   assert.ok(csv.includes(`"Loved it","Design","'=example,""CSV"""\r\n`));
   assert.equal(csv.trim().split("\r\n").length, 2);
 });
-

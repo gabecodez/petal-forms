@@ -41,4 +41,3 @@ The public response endpoint accepts submissions from anyone who has the form li
 Run `npm test` to exercise the self-hosted publish, response, validation, and export flow.
 
 The application is licensed under MIT. Manrope is distributed under the [SIL Open Font License](public/assets/manrope-OFL.txt).
-

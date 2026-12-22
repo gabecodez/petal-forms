@@ -102,4 +102,3 @@ export function renderForm(container, form, { submit, restart = false, local = f
 
   draw();
 }
-

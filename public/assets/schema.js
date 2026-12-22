@@ -76,4 +76,3 @@ export function decodeForm(encoded) {
   const binary = atob(encoded.replaceAll("-", "+").replaceAll("_", "/"));
   return validateForm(JSON.parse(new TextDecoder("utf-8", { fatal: true }).decode(Uint8Array.from(binary, char => char.charCodeAt(0)))));
 }
-

@@ -223,4 +223,3 @@ server.listen(port, host, () => {
   console.log(`Petal Forms is listening at http://${displayHost}:${server.address().port}`);
   if (!configuredPassword) console.log(`Builder sign-in: petal / ${password}`);
 });
-

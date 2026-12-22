@@ -29,4 +29,3 @@ try {
 } catch {
   container.textContent = "This form link is invalid or the form is unavailable.";
 }
-

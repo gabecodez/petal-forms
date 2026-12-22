@@ -233,4 +233,3 @@ if (!location.hostname.endsWith(".github.io")) {
     status.textContent = "The response server is unavailable. You can still export your form or create a preview link.";
   }
 }
-
